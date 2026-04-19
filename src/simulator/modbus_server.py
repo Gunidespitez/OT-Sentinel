@@ -46,4 +46,4 @@ thread = threading.Thread(target=update_temperature, daemon=True)
 thread.start()
 
 print("[*] Modbus server starting on port 5020...")
-StartTcpServer(server_context, address=("localhost", 5020))
+StartTcpServer(server_context, address=("localhost", 5025))
